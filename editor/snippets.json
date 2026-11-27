@@ -1,0 +1,12 @@
+{
+  "break_even_units": {
+    "prefix": "break_even_units",
+    "body": "break_even_units(${1:fixed}, ${2:unit_price}, ${3:variable_cost})",
+    "description": "Break Even Units \u00b7 Calculate the first whole unit count whose positive contribution margin covers fixed overhead. Return minus one for a nonpositive margin."
+  },
+  "Import break_even_units": {
+    "prefix": "use_break_even_units",
+    "body": "use vendor::break_even_units::break_even_units;",
+    "description": "Import the installed Break Even Units module"
+  }
+}
