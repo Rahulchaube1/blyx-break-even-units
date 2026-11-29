@@ -6,6 +6,9 @@ Calculate the first whole unit count whose positive contribution margin covers f
 
 Commerce, allocation and measurement · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-break-even-units](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-break-even-units.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-break-even-units)
+
 ## Function
 
 ```blyx
